@@ -62,3 +62,6 @@ uses the `raw_ingest` column names. Cells (`cell_id`) are assigned in Chapter 6,
 - CLI is `argparse`, not Typer (no extra dependency).
 - `rows()` returns plain dicts; `parse()` wraps them in a Polars DataFrame.
 - Secrets (FIRMS key, ReliefWeb appname) never enter `params`/`raw_ingest` and are scrubbed from errors.
+
+## Chapter 2
+See `CHAPTER2.md` for the completed reconnaissance tooling (fixtures, recon, study design) and the two-day plan.
