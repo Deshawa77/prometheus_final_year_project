@@ -1,0 +1,6 @@
+pyproject.toml
+src/prometheus.egg-info/PKG-INFO
+src/prometheus.egg-info/SOURCES.txt
+src/prometheus.egg-info/dependency_links.txt
+src/prometheus.egg-info/requires.txt
+src/prometheus.egg-info/top_level.txt

@@ -1,0 +1,18 @@
+[project]
+name = "prometheus"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "polars", "pandas", "numpy", "scipy", "statsmodels", "scikit-learn",
+  "shap", "duckdb", "pyarrow", "psycopg[binary]", "httpx", "tenacity",
+  "pydantic", "typer", "python-dotenv", "pyyaml",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-httpx", "hypothesis", "ruff", "mypy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100

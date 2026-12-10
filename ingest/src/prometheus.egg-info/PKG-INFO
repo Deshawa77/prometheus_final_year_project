@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: prometheus
+Version: 0.1.0
+Requires-Python: >=3.11
+Requires-Dist: polars
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: statsmodels
+Requires-Dist: scikit-learn
+Requires-Dist: shap
+Requires-Dist: duckdb
+Requires-Dist: pyarrow
+Requires-Dist: psycopg[binary]
+Requires-Dist: httpx
+Requires-Dist: tenacity
+Requires-Dist: pydantic
+Requires-Dist: typer
+Requires-Dist: python-dotenv
+Requires-Dist: pyyaml
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-httpx; extra == "dev"
+Requires-Dist: hypothesis; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
